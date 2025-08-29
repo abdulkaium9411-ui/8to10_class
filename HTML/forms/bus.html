@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bus Booking Form</title>
+  <style>
+    .bus{
+      background-color: rgb(215, 202, 202);
+      padding:10px;
+      border-radius: 20px;
+      font-size: large;
+      
+    }
+  </style>
+</head>
+<body>
+  <center>
+  <main>
+    <div class="bus">
+      <form action="D:\myfirst_class\forms\login.html" method="post" autocomplete="on">
+        <h1 style="background-color: burlywood;">Bus Ticket Booking</h1>
+        <img style="border-radius: 20px;" src="https://curlytales.com/wp-content/uploads/2025/02/Electric-Sleeper-AC-Bus-NueGo.jpg" width="250"/><br><br>
+
+        <label for="fullname">Full Name</label><br/>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" minlength="3" maxlength="50" required />
+        <br/><br/>
+
+        <label for="email">Email</label><br/>
+        <input type="email" id="email" name="email" placeholder="example@gmail.com" required />
+        <br/><br/>
+
+        <label for="phone">Phone Number</label><br/>
+        <input type="tel" id="phone" name="phone" placeholder="1234567890" required />
+        <br/><br/>
+        <fieldset style="width: 500px;">
+        <legend style="text-align: center; ">Select Seat Number</legend>
+           <h5>Lower</h5>
+           <label><input type="radio" name="seat_no" value="1" required> 1</label>
+           <label><input type="radio" name="seat_no" value="2"> 2w</label>
+           <label><input type="radio" name="seat_no" value="3"> 3</label>
+           <label><input type="radio" name="seat_no" value="4"> 4w</label>
+           <label><input type="radio" name="seat_no" value="5"> 5</label>
+           <label><input type="radio" name="seat_no" value="6"> 6w</label>
+           <label><input type="radio" name="seat_no" value="7"> 7</label>
+           <label><input type="radio" name="seat_no" value="8"> 8w</label>
+           <label><input type="radio" name="seat_no" value="9"> 9</label>
+           <label><input type="radio" name="seat_no" value="10"> 10w</label><br>
+
+           <h5>Upper</h5>
+           <label><input type="radio" name="seat_no" value="1" required> 1</label>
+           <label><input type="radio" name="seat_no" value="2"> 2w</label>
+           <label><input type="radio" name="seat_no" value="3"> 3</label>
+           <label><input type="radio" name="seat_no" value="4"> 4w</label>
+           <label><input type="radio" name="seat_no" value="5"> 5</label>
+           <label><input type="radio" name="seat_no" value="6"> 6w</label>
+           <label><input type="radio" name="seat_no" value="7"> 7</label>
+           <label><input type="radio" name="seat_no" value="8"> 8w</label>
+           <label><input type="radio" name="seat_no" value="9"> 9</label>
+           <label><input type="radio" name="seat_no" value="10"> 10w</label>
+        </fieldset><br>
+
+        <label for="from">From:</label>&nbsp;
+        <select name="from" id="from">
+        <option value="From" selected disabled>--Choose City--</option>
+                <optgroup label="tamilnadu">
+                  <option value="chennai">Chennai</option>
+                  <option value="madurai">Madurai</option>
+                  <option value="trichy">Trichy</option>
+                  <option value="Nagapattinam">Nagapattinam</option>
+                  <option value="Pondy">Pondy</option>
+                  <option value="Cudulur">Cudulur</option>
+                </optgroup>
+                 <optgroup label="kerala">
+                  <option value="kolikodu">kolikodu</option>
+                  <option value="munar">munar</option>
+                  <option value="kochi">kochi</option>
+                </optgroup>
+        </select>
+        <br/><br/>
+        <label for="to">To:</label>&nbsp;
+        <select name="To" id="To">
+        <option value="To" selected disabled>--Choose City--</option>
+                <optgroup label="tamilnadu">
+                  <option value="chennai">Chennai</option>
+                  <option value="madurai">Madurai</option>
+                  <option value="trichy">Trichy</option>
+                  <option value="Nagapattinam">Nagapattinam</option>
+                  <option value="Pondy">Pondy</option>
+                  <option value="Cudulur">Cudulur</option>
+                </optgroup>
+                 <optgroup label="kerala">
+                  <option value="kolikodu">kolikodu</option>
+                  <option value="munar">munar</option>
+                  <option value="kochi">kochi</option>
+                </optgroup>
+                </select>
+        <br/><br/>
+        <label for="pickup point">Pickup point:</label>&nbsp;
+        <select name="Pickup point" id="Pickup point">
+        <option value="Pickup point" selected disabled>--pick up--</option>
+                <optgroup label="Chennai">
+                  <option value="CMBT">CMBT</option>
+                  <option value="Guindy">Guindy</option>
+                  <option value="KCBT">KCBT</option>
+                </optgroup>
+                <optgroup label="kerala">
+                  <option value="kochi bus_std">kochi bus_std</option>
+                  <option value="munnar depo">munnar depo</option>
+                </optgroup>
+                <optgroup label="Nagapattinam">
+                  <option value="new bus_std">new bus_std</option>
+                  <option value="collecter office">collecter office</option>
+                </optgroup>
+                </select><br><br>
+                  
+        
+        <label for="Droping point">Droping point:</label>&nbsp;
+        <select name="Droping point" id="Droping point">
+        <option value="Droping point" selected disabled>--Drop up--</option>
+                <optgroup label="Chennai">
+                  <option value="CMBT">CMBT</option>
+                  <option value="Guindy">Guindy</option>
+                  <option value="KCBT">KCBT</option>
+                </optgroup>
+                <optgroup label="kerala">
+                  <option value="kochi bus_std">kochi bus_std</option>
+                  <option value="munnar depo">munnar depo</option>
+                </optgroup>
+                <optgroup label="Nagapattinam">
+                  <option value="new bus_std">new bus_std</option>
+                  <option value="collecter office">collecter office</option>
+                </optgroup>
+              </select>
+              <br><br> 
+
+
+        <label>Bus type:</label>&nbsp;
+        <select name="bus_type" required>
+          <option value="Selected Disabled">--bus type--</option>
+          <option value="AC">AC</option>
+          <option value="Non-AC">Non-AC</option>
+          <option value="Sleeper">Sleeper</option>
+        </select><br><br>
+
+
+        <label for="time">Departure Time:</label>&nbsp;
+        <select id="time" name="departure_time" required>
+          <option value="Selected Disabled">--Dep <Time></Time>--</option>
+          <option value="Morning">Morning (6 AM - 12 PM)</option>
+          <option value="Afternoon">Afternoon (12 PM - 4 PM)</option>
+          <option value="Evening">Evening (4 PM - 9 PM)</option>
+          <option value="Night">Night (9 PM - 12 AM)</option>
+        </select>
+        <br/><br/>
+
+        <p>Choose your Gender</p>
+        <label for="male">Male</label>&nbsp;
+        <input type="radio" name="gender"  />
+        <label for="female">Female</label>
+        <input type="radio" name="gender">
+        <br/><br/>
+
+        <label for="passengers">Number of Passengers</label><br/>
+        <input type="range" id="passengers" name="passengers" min="1" max="6" />
+        <br/><br/>
+
+        <input type="submit" value="Book Now" />
+        <input type="reset" value="Reset" />
+      </form>
+    </div>
+  </main>
+  </center>
+</body>
+</html>

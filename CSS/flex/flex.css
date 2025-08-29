@@ -1,0 +1,98 @@
+body{
+    background-color: burlywood;
+    padding: 10%;
+    margin: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    gap: 10px;
+}
+.box{
+    background-color: black;
+    color: darkslategray;
+    width: 100px;
+    height: 100px;
+    padding: 10%;
+    margin: auto;
+    border: 10px;
+    border-color:rgb(27, 86, 175);
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bolder;
+    font-size: 25px;
+}
+.box1{
+    background-color: black;
+    color: darkslategray;
+    width: 100px;
+    height: 100px;
+    padding: 10%;
+    margin: auto;
+    border: 10px;
+    border-color:rgb(27, 86, 175);
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bolder;
+    font-size: 25px;
+    
+}
+.box2{
+    background-color: black;
+    color: darkslategray;
+    width: 100px;
+    height: 100px;
+    padding: 10%;
+    margin: auto;
+    border: 10px;
+    border-color:rgb(27, 86, 175);
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bolder;
+    font-size: 25px;
+}
+.box3{
+    background-color: black;
+    color: darkslategray;
+    width: 100px;
+    height: 100px;
+    padding: 10%;
+    margin: auto;
+    border: 10px;
+    border-color:rgb(27, 86, 175);
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bolder;
+    font-size: 25px;
+    
+}
+.box4{
+    background-color: black;
+    color: darkslategray;
+    width: 100px;
+    height: 100px;
+    padding: 10%;
+    margin: auto;
+    border: 10px;
+    border-color:rgb(27, 86, 175);
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bolder;
+    font-size: 25px;
+}

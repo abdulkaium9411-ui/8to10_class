@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>firstpswd</title>
+<script>
+function demo() {
+    var firstpassword = document.myform.password.value;
+    var secondpassword = document.myform.confirmpassword.value;
+    if (firstpassword === secondpassword) {
+        alert("Passwords match!");
+    } else {
+        alert("Passwords do not match!");
+        return false;
+    }
+}
+</script>
+</head>
+<body>
+    <form name="myform" method="post" action="abc.php">
+        Password: <input type="password" name="password"><br><br>
+        Confirm Password: <input type="password" name="confirmpassword"><br><br>
+        <input type="button" onclick="demo()" value="Submit">    
+    </form>
+</body>
+</html>

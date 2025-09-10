@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form name="myform" method="post" action="abc.php">
+        Enter a no: <input type="text" name="number"><br><br>
+        <input type="button" onclick="validateNumber()" value="Submit">
+    </form>
+
+    <script>
+        function validateNumber() {
+            var number = document.myform.number.value;
+            if (isNaN(number) || number.trim() === "") {
+                alert("Please enter a valid number.");
+                return false;
+            } else {
+                alert("Valid number entered: " + number);
+            }
+        }
+    </script>
+</body>
+</html>
